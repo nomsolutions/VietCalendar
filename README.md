@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/nomsolutions/VietCalendar/releases/download/latest/VietCalendar.exe"><b>⬇ TẢI BẢN MỚI NHẤT</b></a>
+  <a href="https://github.com/nomsolutions/VietCalendar/releases/latest/download/VietCalendar.exe"><b>⬇ TẢI BẢN MỚI NHẤT</b></a>
   <br>
   <sub>Một tệp <code>VietCalendar.exe</code> (~3 MB), chạy trực tiếp, không cần cài đặt .NET</sub>
 </p>
