@@ -7,13 +7,12 @@
 
 <p align="center">
   <a href="https://github.com/nomsolutions/VietCalendar/releases/latest"><img src="https://img.shields.io/github/v/release/nomsolutions/VietCalendar?label=Phi%C3%AAn%20b%E1%BA%A3n&color=29ABE2" alt="Phiên bản"></a>
-  <a href="https://github.com/nomsolutions/VietCalendar/releases"><img src="https://img.shields.io/github/downloads/nomsolutions/VietCalendar/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=A5CE3A" alt="Lượt tải"></a>
+  <a href="https://github.com/nomsolutions/VietCalendar/releases"><img src="https://img.shields.io/github/downloads/nomsolutions/VietCalendar/total?label=L%C6%B0%E1%BB%A3t%20t%E1%BA%A3i&color=A5CE3A&cacheSeconds=3600" alt="Lượt tải"></a>
   <img src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?logo=windows" alt="Windows 10 | 11">
 </p>
 
 <p align="center">
-  <a href="https://github.com/nomsolutions/VietCalendar/releases/latest"><b>⬇ Tải bản mới nhất</b></a><br>
-  <a href="https://github.com/nomsolutions/VietCalendar/releases/download/v1.6.2/VietCalendar.exe"><b>(HOẶC TẢI TRỰC TIẾP)</b></a>
+  <a href="https://github.com/nomsolutions/VietCalendar/releases/download/latest/VietCalendar.exe"><b>⬇ TẢI BẢN MỚI NHẤT</b></a>
   <br>
   <sub>Một tệp <code>VietCalendar.exe</code> (~3 MB), chạy trực tiếp, không cần cài đặt .NET</sub>
 </p>
